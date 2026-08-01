@@ -8,7 +8,7 @@
 ///
 /// let values_x = [1.0, 2.0, 3.0];
 /// let values_y = [4.0, 5.0, 6.0];
-/// let r = covariance(&values_x, &values_y);
+/// let r = correlation(&values_x, &values_y);
 /// assert_eq!(r, Some(1.0));
 /// ```
 use super::{covariance, std_deviation};
